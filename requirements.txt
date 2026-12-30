@@ -1,0 +1,8 @@
+# For train.ipynb (laptop or PC)
+tensorflow
+opencv-python
+numpy
+matplotlib
+scikit-learn
+pillow
+scipy
