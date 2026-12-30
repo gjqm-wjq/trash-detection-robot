@@ -2,7 +2,7 @@
 
 A Raspberry Pi robot that looks for trash with its camera. When it sees trash, it moves an arm to push it. If not, it keeps driving forward.
 
-Built with my ITE team in 2024.
+Built with my ITE team of 5 in 2024.
 
 ## How it works
 
@@ -49,6 +49,6 @@ The training set had 1,161 images. In the last training round, ResNet50 (the mod
 
 ## Credits
 
-Built with my ITE team.
+Built with my ITE team of 5.
 
 The models use VGG19 and ResNet50 from Keras, pre-trained on ImageNet.
