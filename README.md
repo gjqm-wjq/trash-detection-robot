@@ -1,5 +1,7 @@
 # Trash Detection Robot
 
+![The trash detection robot, built with a Raspberry Pi and LEGO SPIKE parts](robot.jpg)
+
 A Raspberry Pi robot that looks for trash with its camera. When it sees trash, it moves an arm to push it. If not, it keeps driving forward.
 
 Built with my ITE team of 5 in 2024.
